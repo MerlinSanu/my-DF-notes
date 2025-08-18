@@ -1,0 +1,35 @@
+# VirusTotal Analysis Report
+
+## 📁 File Info
+- Filename: infected.zip
+- File inside: ae2a513b61febc225d5e374ab22dba754a3d38e49b7bbd442fe3f9bab16b8fb1.exe
+- Hashes:
+  - MD5: d41d8cd98f00b204e9800998ecf8427e
+  - SHA1: da39a3ee5e6b4b0d3255bfef95601890afd80709
+  - SHA256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+
+## 🧪 Detection
+| Engine              | Detection |
+|ALYac                |Antiy-AVL|
+| Acronis (Static ML) |AhnLab-V3|
+|Avast-Mobile         |AVG|
+|Google               |Gridinsoft (no cloud)|
+
+## 📡 Network Indicators
+|Domain                 |Detections	 |Created	 |Registrar
+|api.telegram.org       |3/94            |2003-12-15     |GoDaddy.com, LLC
+|checkip.dyndns.org     |0/ 94           |1998-11-22     |MarkMonitor Inc.
+
+## 📊 Behavioral Summary
+No sandbox behavior available in VirusTotal for this sample.
+
+## 🗣️ Community Insight
+No comments found
+
+## 🔐 Public Link
+https://www.virustotal.com/gui/file/f630d61a35d98b69b7d9e22200030dcf4752932860872142dfac8acda031bdc7/details
+
+## 🖼️ Screenshots
+![Detection Screenshot](screenshots/detection.png)
+![Relations Screenshot](screenshots/relations.png)
+![Community Screenshot](screenshots/community.png)
